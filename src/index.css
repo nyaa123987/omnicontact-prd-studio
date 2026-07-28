@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-omni-bg text-omni-navy;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd3df;
+  border-radius: 4px;
+}
+
+@layer components {
+  .input {
+    @apply w-full border border-omni-line rounded-md px-3 py-2.5 text-sm text-omni-navy
+      placeholder:text-omni-navy/40 focus:outline-none focus:ring-2 focus:ring-omni-teal/40
+      focus:border-omni-teal;
+  }
+  .btn-primary {
+    @apply bg-omni-coral hover:bg-omni-coral/90 disabled:bg-omni-coral/40
+      disabled:cursor-not-allowed text-white font-display font-medium text-sm
+      py-2.5 rounded-md transition-colors;
+  }
+}
